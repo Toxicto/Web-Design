@@ -41,3 +41,4 @@ export const getServerRoot = async () => {
 
     check(res, {"status is 200": (r) => r.status === 200})
 }
+//Aizmirsu
